@@ -18,7 +18,7 @@ Simple à utiliser, difficile à prendre en défaut, fait pour durer : c'est un 
 
 ## Votre réveil en un coup d'œil
 
-<img src="images/reveil-devant.webp" alt="Le réveil vu de devant" width="520">
+<img src="images/reveil-devant.webp" alt="Le réveil vu de devant" width="260">
 
 De devant, tout est simple : un écran, aucune commande à chercher. La température extérieure est en haut, l'heure en gros chiffres rouges au centre, la date juste en dessous, puis l'heure de la prochaine alarme. Tout en bas, les lettres **D L M M J V S** représentent les jours de la semaine, du dimanche au samedi.
 
@@ -26,23 +26,21 @@ Une lettre verte veut dire que l'alarme de ce jour est active. Une lettre rouge 
 
 L'heure de l'alarme affichée est toujours la prochaine qui sonnera. Si elle est écrite en vert, elle est active. Si elle est écrite en rouge, aucune alarme ne sonnera. Pendant un snooze, l'écran affiche plutôt **Snooze** en jaune, avec l'heure à laquelle l'alarme sonnera de nouveau.
 
-<img src="images/ecran-principal.png" alt="L'écran principal" width="420">
+<img src="images/ecran-principal.png" alt="L'écran principal" width="210">
 
 Dans le coin supérieur droit, deux petits témoins vous disent si tout va bien. L'icône Wi-Fi verte confirme que l'heure Internet est synchronisée. Si elle est grise, le réveil n'a pas l'heure Internet pour le moment : la température disparaît, mais l'heure et l'alarme continuent normalement. Le mot **RTC** en vert confirme que l'horloge interne est en santé. S'il devient gris et barré en rouge, l'horloge interne a un problème.
 
-<img src="images/ecran-icone-wifi-grise.png" alt="Icône Wi-Fi grise" width="420">
-
-<img src="images/ecran-icone-rtc-grise.png" alt="RTC gris barré en rouge" width="420">
+<img src="images/ecran-icone-wifi-grise.png" alt="Icône Wi-Fi grise" width="210"> <img src="images/ecran-icone-rtc-grise.png" alt="RTC gris barré en rouge" width="210">
 
 ### Les boutons et le capteur
 
-<img src="images/reveil-dessus-angle-annote.webp" alt="Le dessus du réveil" width="520">
+<img src="images/reveil-dessus-angle-annote.webp" alt="Le dessus du réveil" width="260">
 
 Sur le dessus se trouve le gros bouton **STOP**, facile à trouver même dans le noir. Dans le coin du dessus, le capteur infrarouge surveille le passage de votre main : c'est lui qui vous donne le snooze le matin et qui éclaire l'écran la nuit quand vous passez la main au-dessus.
 
 Gardez toujours le dessus du capteur libre. Rien ne doit flotter, pendre ou bouger au-dessus du réveil — rideau, fil, décoration ou animal qui passe — parce que pour le capteur, c'est comme une main qui passe : il peut déclencher un snooze si l'alarme est en train de sonner, ou éclairer l'écran sans raison. Posez le réveil dans un endroit dégagé, capteur libre vers le haut.
 
-<img src="images/reveil-derriere-annote.webp" alt="L'arrière du réveil" width="520">
+<img src="images/reveil-derriere-annote.webp" alt="L'arrière du réveil" width="260">
 
 Derrière, trois boutons servent aux réglages. De gauche à droite, quand on regarde l'arrière du réveil : **MOINS -**, **PLUS +** et **MODE**. MODE fait avancer d'un réglage à l'autre, PLUS et MOINS changent la valeur affichée. Ils sont derrière exprès : on ne les accroche pas par accident, et le bouton qu'on utilise tous les jours, STOP, reste sur le dessus, sous la main.
 
@@ -50,7 +48,7 @@ Derrière, trois boutons servent aux réglages. De gauche à droite, quand on re
 
 Posez le réveil à sa place, capteur infrarouge libre vers le haut, puis branchez-le. Au premier démarrage, les alarmes sont inactives : les lettres des jours sont rouges et aucune alarme ne sonnera tant que vous ne l'aurez pas activée. Si l'écran affiche **HEURE A REGLER** en orange, c'est normal : le réveil ne connaît pas encore l'heure, il attend votre Wi-Fi.
 
-<img src="images/ecran-heure-a-regler.png" alt="HEURE A REGLER au premier démarrage" width="420">
+<img src="images/ecran-heure-a-regler.png" alt="HEURE A REGLER au premier démarrage" width="210">
 
 ### Connecter le Wi-Fi de la maison
 
@@ -63,11 +61,11 @@ Votre cellulaire et votre réveil doivent être sur le même réseau de maison p
 1. Derrière le réveil, maintenez le bouton **MODE** enfoncé. Vous entendrez un bip après environ 2 secondes, puis deux bips après environ 5 secondes. Relâchez après les deux bips : le réveil cherche les réseaux Wi-Fi autour de lui.
 2. La liste des réseaux disponibles apparaît. Faites défiler avec **PLUS +** et **MOINS -** jusqu'à votre réseau de maison, puis appuyez sur **MODE** pour le choisir.
 
-<img src="images/ecran-liste-wifi.png" alt="Liste des réseaux Wi-Fi" width="420">
+<img src="images/ecran-liste-wifi.png" alt="Liste des réseaux Wi-Fi" width="210">
 
 3. Entrez le mot de passe de votre Wi-Fi. **PLUS +** et **MOINS -** font défiler les caractères, **MODE** ajoute le caractère affiché dans le carré blanc, et **STOP**, sur le dessus, valide le mot de passe quand il est complet.
 
-<img src="images/ecran-mot-de-passe-wifi.png" alt="Entrée du mot de passe Wi-Fi" width="420">
+<img src="images/ecran-mot-de-passe-wifi.png" alt="Entrée du mot de passe Wi-Fi" width="210">
 
 4. Le réveil se connecte, va chercher l'heure sur Internet et se met à l'heure tout seul, avec le bon fuseau horaire et les changements d'heure automatiques. L'icône Wi-Fi devient verte et la température extérieure apparaît en haut de l'écran.
 
@@ -91,17 +89,13 @@ Les réglages défilent toujours dans le même ordre :
 
 D'abord l'heure, puis les minutes de l'alarme du lundi au vendredi.
 
-<img src="images/ecran-menu-alarme-semaine-heure.png" alt="Réglage de l'heure de l'alarme de semaine" width="420">
-
-<img src="images/ecran-menu-alarme-semaine-minute.png" alt="Réglage des minutes de l'alarme de semaine" width="420">
+<img src="images/ecran-menu-alarme-semaine-heure.png" alt="Réglage de l'heure de l'alarme de semaine" width="210"> <img src="images/ecran-menu-alarme-semaine-minute.png" alt="Réglage des minutes de l'alarme de semaine" width="210">
 
 ### Alarme de fin de semaine
 
 Ensuite l'heure, puis les minutes de l'alarme du samedi et du dimanche. Elle est complètement indépendante de celle de semaine : vous pouvez vous lever tôt la semaine et dormir plus tard la fin de semaine, sans jamais retoucher vos réglages.
 
-<img src="images/ecran-menu-alarme-week-end-heure.png" alt="Réglage de l'heure de l'alarme de fin de semaine" width="420">
-
-<img src="images/ecran-menu-alarme-week-end-minute.png" alt="Réglage des minutes de l'alarme de fin de semaine" width="420">
+<img src="images/ecran-menu-alarme-week-end-heure.png" alt="Réglage de l'heure de l'alarme de fin de semaine" width="210"> <img src="images/ecran-menu-alarme-week-end-minute.png" alt="Réglage des minutes de l'alarme de fin de semaine" width="210">
 
 ### Heure et date manuelles*
 
@@ -113,21 +107,19 @@ Sans Wi-Fi, le réveil vous laisse aussi régler l'heure, les minutes, le jour, 
 
 Choisissez l'unité de la température extérieure affichée en haut de l'écran, avec PLUS ou MOINS.
 
-<img src="images/ecran-menu-temperature.png" alt="Choix Celsius ou Fahrenheit" width="420">
+<img src="images/ecran-menu-temperature.png" alt="Choix Celsius ou Fahrenheit" width="210">
 
 ### Heures de nuit
 
 Choisissez l'heure où le réveil passe en mode nuit et l'heure où il en sort. Pendant les heures de nuit, l'écran baisse à la luminosité de nuit que vous avez choisie, pour ne pas éclairer la chambre.
 
-<img src="images/ecran-menu-debut-nuit.png" alt="Début des heures de nuit" width="420">
-
-<img src="images/ecran-menu-fin-nuit.png" alt="Fin des heures de nuit" width="420">
+<img src="images/ecran-menu-debut-nuit.png" alt="Début des heures de nuit" width="210"> <img src="images/ecran-menu-fin-nuit.png" alt="Fin des heures de nuit" width="210">
 
 ### Luminosité de nuit
 
 Réglez la luminosité de l'écran pendant les heures de nuit, entre 5 et 180. L'écran prend tout de suite la luminosité choisie, comme ça vous voyez le résultat pendant que vous réglez. C'est le dernier réglage : un appui de plus sur MODE, ou 6 secondes sans toucher, et le réveil retourne à l'écran de l'heure.
 
-<img src="images/ecran-menu-luminosite.png" alt="Luminosité de nuit" width="420">
+<img src="images/ecran-menu-luminosite.png" alt="Luminosité de nuit" width="210">
 
 Quand l'heure Internet fonctionne, il n'y a aucun réglage d'heure ou de date à faire : le réveil s'en occupe tout seul, partout dans le monde, changements d'heure compris.
 
@@ -141,27 +133,23 @@ Tout se fait avec le gros bouton **STOP** sur le dessus, depuis l'écran de l'he
 
 Maintenez STOP environ **2 secondes**, jusqu'au premier bip, puis relâchez tout de suite : l'alarme de **semaine** s'active ou se désactive.
 
-<img src="images/ecran-semaine-active.png" alt="Semaine active" width="420">
-
-<img src="images/ecran-semaine-inactive.png" alt="Semaine inactive" width="420">
+<img src="images/ecran-semaine-active.png" alt="Semaine active" width="210"> <img src="images/ecran-semaine-inactive.png" alt="Semaine inactive" width="210">
 
 Pour la **fin de semaine**, continuez de tenir STOP après le premier bip, jusqu'à environ **5 secondes** et aux deux bips, puis relâchez : l'alarme de fin de semaine s'active ou se désactive. Ne relâchez pas au premier bip, sinon c'est l'alarme de semaine que vous changerez.
 
-<img src="images/ecran-week-end-actif.png" alt="Fin de semaine active" width="420">
-
-<img src="images/ecran-week-end-inactif.png" alt="Fin de semaine inactive" width="420">
+<img src="images/ecran-week-end-actif.png" alt="Fin de semaine active" width="210"> <img src="images/ecran-week-end-inactif.png" alt="Fin de semaine inactive" width="210">
 
 L'écran confirme tout de suite votre choix, avec l'heure de l'alarme concernée.
 
 Vérifiez ensuite les lettres des jours en bas de l'écran : vertes pour les jours où l'alarme sonnera, rouges pour les jours où elle ne sonnera pas. L'heure affichée en vert est la prochaine alarme qui sonnera; si elle est en rouge, aucune alarme n'est active.
 
-<img src="images/ecran-principal.png" alt="Lettres des jours vertes et rouges" width="420">
+<img src="images/ecran-principal.png" alt="Lettres des jours vertes et rouges" width="210">
 
 Sur cet exemple, les lettres du lundi au vendredi sont vertes, donc l'alarme de semaine sonnera, et celles du dimanche et du samedi sont rouges, donc l'alarme de fin de semaine ne sonnera pas.
 
 ### Quand l'alarme sonne
 
-<img src="images/ecran-alarme-sonne.png" alt="L'alarme sonne" width="420">
+<img src="images/ecran-alarme-sonne.png" alt="L'alarme sonne" width="210">
 
 Quand l'alarme sonne, l'écran clignote et affiche l'heure de l'alarme, pour que vous sachiez tout de suite quelle alarme vous réveille.
 
@@ -169,13 +157,11 @@ Deux choix, sans chercher de bouton dans le noir :
 
 **Passez la main au-dessus du réveil** : le capteur infrarouge vous donne un snooze de 9 minutes. L'écran affiche **Snooze** en jaune avec la nouvelle heure, et passé ce délai de 9 minutes, l'alarme sonne à nouveau. Il n'y a aucune limite au nombre de snoozes : tant que vous n'appuyez pas sur STOP, l'alarme repartira toutes les 9 minutes, aussi longtemps que vous passerez la main.
 
-<img src="images/ecran-snooze-message.png" alt="Message snooze" width="420">
-
-<img src="images/ecran-snooze.png" alt="Écran pendant le snooze" width="420">
+<img src="images/ecran-snooze-message.png" alt="Message snooze" width="210"> <img src="images/ecran-snooze.png" alt="Écran pendant le snooze" width="210">
 
 **Appuyez sur STOP**, sur le dessus : l'alarme s'arrête pour la journée. Elle reste active pour le lendemain, à la même heure. Vous pouvez appuyer sur STOP à n'importe quel moment, pendant que l'alarme sonne ou pendant la période de snooze : le mot **Snooze** en jaune disparaît et l'affichage revient à la normale.
 
-<img src="images/ecran-alarme-coupee.png" alt="Alarme coupée avec STOP" width="420">
+<img src="images/ecran-alarme-coupee.png" alt="Alarme coupée avec STOP" width="210">
 
 Pendant le snooze, les menus de réglages sont bloqués exprès : on ne change pas ses réglages à moitié endormi. Le seul bouton qui répond, c'est STOP, pour arrêter l'alarme pour la journée. Une fois STOP appuyé et l'affichage revenu à la normale, les réglages redeviennent accessibles comme d'habitude.
 
@@ -251,21 +237,17 @@ La page a quatre gros boutons en haut : **ALARME SEMAINE**, **ALARME WEEK-END**,
 
 Pour les alarmes, les boutons **H +** et **M +** augmentent l'heure et les minutes, **H -** et **M -** les diminuent. Le gros bouton **ACTIVE** ou **INACTIVE** en dessous active ou désactive l'alarme affichée. Vert veut dire active, rouge veut dire inactive, comme les lettres sur le réveil.
 
-<img src="images/cellulaire-alarme-semaine-inactive.png" alt="Alarme de semaine inactive sur le cellulaire" width="300">
+<img src="images/cellulaire-alarme-semaine-inactive.png" alt="Alarme de semaine inactive sur le cellulaire" width="150"> <img src="images/cellulaire-alarme-semaine-active.png" alt="Alarme de semaine active sur le cellulaire" width="150">
 
-<img src="images/cellulaire-alarme-semaine-active.png" alt="Alarme de semaine active sur le cellulaire" width="300">
-
-<img src="images/cellulaire-alarme-week-end-inactive.png" alt="Alarme de fin de semaine inactive sur le cellulaire" width="300">
-
-<img src="images/cellulaire-alarme-week-end-active.png" alt="Alarme de fin de semaine active sur le cellulaire" width="300">
+<img src="images/cellulaire-alarme-week-end-inactive.png" alt="Alarme de fin de semaine inactive sur le cellulaire" width="150"> <img src="images/cellulaire-alarme-week-end-active.png" alt="Alarme de fin de semaine active sur le cellulaire" width="150">
 
 Pour les heures de nuit, **DEB +** et **DEB -** règlent l'heure où le réveil passe en mode nuit, et **FIN +** et **FIN -** l'heure où il en sort.
 
-<img src="images/cellulaire-heures-de-nuit.png" alt="Heures de nuit sur le cellulaire" width="300">
+<img src="images/cellulaire-heures-de-nuit.png" alt="Heures de nuit sur le cellulaire" width="150">
 
 Pour la luminosité de nuit, les boutons **+** et **-** règlent la luminosité de l'écran pendant les heures de nuit, et le réveil prend tout de suite la luminosité choisie pour que vous voyiez le résultat.
 
-<img src="images/cellulaire-luminosite.png" alt="Luminosité de nuit sur le cellulaire" width="300">
+<img src="images/cellulaire-luminosite.png" alt="Luminosité de nuit sur le cellulaire" width="150">
 
 En bas de la page, le bouton **MODE D'EMPLOI** vous amène directement à ces instructions, chaque fois que vous en avez besoin.
 
@@ -283,19 +265,15 @@ Votre réveil fonctionne aussi sans Wi-Fi. Sans réseau, il garde son heure, son
 
 Si le réveil n'a jamais eu l'heure, par exemple à la première utilisation sans Wi-Fi, il affiche **HEURE A REGLER** en orange à la place de la date. C'est sa façon de vous dire honnêtement qu'il ne connaît pas encore l'heure, plutôt que d'afficher n'importe quoi.
 
-<img src="images/ecran-heure-a-regler.png" alt="Heure à régler" width="420">
+<img src="images/ecran-heure-a-regler.png" alt="Heure à régler" width="210">
 
 Pour régler l'heure et la date à la main, derrière le réveil, maintenez **MODE** environ 2 secondes jusqu'au bip, puis relâchez. Après les réglages des alarmes, le réveil vous proposera l'heure, les minutes, puis la date complète : jour, mois et année. **MODE** fait passer au réglage suivant, **PLUS +** et **MOINS -** changent la valeur. Ces réglages n'apparaissent que lorsque le réveil n'a pas reçu l'heure par Internet; dès que le Wi-Fi lui donne l'heure juste, ils disparaissent des menus, parce qu'il n'y a plus rien à régler à la main.
 
-<img src="images/ecran-menu-horloge-heure.png" alt="Réglage de l'heure de l'horloge" width="420">
+<img src="images/ecran-menu-horloge-heure.png" alt="Réglage de l'heure de l'horloge" width="210"> <img src="images/ecran-menu-horloge-minute.png" alt="Réglage des minutes de l'horloge" width="210">
 
-<img src="images/ecran-menu-horloge-minute.png" alt="Réglage des minutes de l'horloge" width="420">
+<img src="images/ecran-menu-date-jour.png" alt="Réglage du jour" width="210"> <img src="images/ecran-menu-date-mois.png" alt="Réglage du mois" width="210">
 
-<img src="images/ecran-menu-date-jour.png" alt="Réglage du jour" width="420">
-
-<img src="images/ecran-menu-date-mois.png" alt="Réglage du mois" width="420">
-
-<img src="images/ecran-menu-date-annee.png" alt="Réglage de l'année" width="420">
+<img src="images/ecran-menu-date-annee.png" alt="Réglage de l'année" width="210">
 
 Dès que l'heure est réglée, à la main ou par le Wi-Fi, le message **HEURE A REGLER** disparaît et la date s'affiche normalement.
 
@@ -313,11 +291,11 @@ Si vous vendez ou donnez votre réveil, faites une remise à zéro complète ava
 
 Sur l'écran normal, derrière le réveil, maintenez **PLUS +** et **MOINS -** ensemble pendant 10 secondes. Rien ne s'affiche pendant les 5 premières secondes : c'est voulu, pour ne pas attirer l'attention d'un enfant curieux. Pendant les 5 dernières secondes, un compte à rebours s'affiche. Si vous relâchez les boutons avant la fin, tout est annulé et rien n'est effacé.
 
-<img src="images/ecran-remise-a-zero-decompte.png" alt="Compte à rebours de la remise à zéro" width="420">
+<img src="images/ecran-remise-a-zero-decompte.png" alt="Compte à rebours de la remise à zéro" width="210">
 
 À la fin du compte à rebours, le réveil demande une dernière confirmation. Appuyez sur **MODE**, derrière, pour confirmer et tout effacer. Appuyez sur **STOP**, sur le dessus, pour annuler. Si vous ne touchez à rien pendant 5 secondes, le réveil annule tout seul : rien n'est effacé par accident.
 
-<img src="images/ecran-remise-a-zero-confirmation.png" alt="Confirmation de la remise à zéro" width="420">
+<img src="images/ecran-remise-a-zero-confirmation.png" alt="Confirmation de la remise à zéro" width="210">
 
 Après la confirmation, le réveil redémarre comme à sa première utilisation. Son nouveau propriétaire n'aura qu'à suivre la première installation, au début de ces instructions.
 
