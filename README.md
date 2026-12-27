@@ -290,3 +290,35 @@ Pour régler l'heure et la date à la main, derrière le réveil, maintenez **MO
 Dès que l'heure est réglée, à la main ou par le Wi-Fi, le message **HEURE A REGLER** disparaît et la date s'affiche normalement.
 
 Même sans Wi-Fi, la date avance toute seule, mois après mois, année après année, et le réveil connaît les années bissextiles : février aura 29 jours les années où il le faut, et jamais un 30 février.
+
+## Il se souvient de tout, et il s'entretient tout seul
+
+Vos réglages sont gardés dans la mémoire du réveil : vos alarmes de semaine et de fin de semaine, activées ou non, vos heures de nuit, votre luminosité, votre choix de degrés Celsius ou Fahrenheit, et votre réseau Wi-Fi. Débranchez-le, déplacez-le dans une autre pièce, laissez-le sans courant pendant une panne : au retour, tout est exactement comme vous l'aviez laissé. Vous n'avez jamais à tout recommencer.
+
+Le réveil surveille aussi son propre fonctionnement. Si quelque chose se bloque à l'intérieur, il redémarre tout seul, sans perdre vos réglages ni votre alarme. Et de temps en temps, seulement quand le moment est sans danger, jamais pendant la nuit, jamais pendant qu'une alarme sonne ou pendant un snooze, il peut faire un petit redémarrage d'entretien de sa mémoire. Ça prend quelques secondes, vos réglages et votre alarme sont conservés, et vous n'avez rien à faire. C'est sa façon de rester fiable année après année, sans que vous ayez à y penser.
+
+## Remise à zéro complète
+
+Si vous vendez ou donnez votre réveil, faites une remise à zéro complète avant de le remettre à son nouveau propriétaire. Elle efface votre réseau Wi-Fi, son mot de passe et tous vos réglages. Le réveil repart alors comme un réveil neuf, et ses alarmes sont désactivées, pour ne réveiller personne par surprise.
+
+Sur l'écran normal, derrière le réveil, maintenez **PLUS +** et **MOINS -** ensemble pendant 10 secondes. Rien ne s'affiche pendant les 5 premières secondes : c'est voulu, pour ne pas attirer l'attention d'un enfant curieux. Pendant les 5 dernières secondes, un compte à rebours s'affiche. Si vous relâchez les boutons avant la fin, tout est annulé et rien n'est effacé.
+
+![Compte à rebours de la remise à zéro](images/ecran-remise-a-zero-decompte.png)
+
+À la fin du compte à rebours, le réveil demande une dernière confirmation. Appuyez sur **MODE**, derrière, pour confirmer et tout effacer. Appuyez sur **STOP**, sur le dessus, pour annuler. Si vous ne touchez à rien pendant 5 secondes, le réveil annule tout seul : rien n'est effacé par accident.
+
+![Confirmation de la remise à zéro](images/ecran-remise-a-zero-confirmation.png)
+
+Après la confirmation, le réveil redémarre comme à sa première utilisation. Son nouveau propriétaire n'aura qu'à suivre la première installation, au début de ces instructions.
+
+## Batteries et entretien
+
+Votre réveil contient une batterie rechargeable au lithium, protégée contre la surcharge, la décharge excessive, la surintensité et les courts-circuits, en plus du circuit de charge protégé du réveil lui-même. En usage normal, laissez le réveil branché : sa batterie se recharge toute seule et reste prête pour la prochaine panne de courant.
+
+Si vous rangez le réveil débranché pendant plusieurs mois, sa batterie peut finir par ne plus être bonne, malgré ses protections. C'est le sort de toutes les batteries au lithium laissées trop longtemps sans charge. Avant un long rangement, laissez le réveil branché le temps de bien charger sa batterie, et rebranchez-le de temps en temps pendant le rangement. Si, après un très long moment débranché, le réveil ne démarre plus ou ne garde plus sa charge, sa batterie doit être remplacée.
+
+Une deuxième petite batterie, à l'intérieur, garde l'heure et la date même quand la batterie principale est vide. Elle dure des années. Le jour où elle sera finie, le réveil vous le dira honnêtement en affichant **HEURE A REGLER**, et son témoin d'horloge interne (RTC), à droite de l'écran, deviendra gris avec un X rouge.
+
+Le remplacement d'une batterie est possible, mais il demande une certaine habileté : le boîtier doit être ouvert avec soin et la batterie remplacée par un modèle identique, en respectant sa polarité et ses protections. Si vous n'êtes pas à l'aise avec ce genre de travail, confiez-le à un professionnel de la réparation électronique. Dans tous les cas, ne forcez jamais le boîtier et ne remplacez pas la batterie par un modèle différent de celui d'origine.
+
+Gardez aussi le capteur infrarouge, sur le dessus du réveil, toujours libre. Rien ne doit flotter, pendre ou bouger au-dessus du réveil : rideau, fil, décoration, animal qui passe. Pour le capteur, c'est comme si on passait la main, et ça peut déclencher un snooze si l'alarme sonne, ou allumer l'écran en pleine nuit. Placez votre réveil dans un endroit dégagé, avec le capteur libre vers le haut, et il ne vous réveillera que quand c'est le temps.
