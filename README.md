@@ -60,6 +60,62 @@ Un réseau fiable et une bonne connexion sont nécessaires pour l'heure automati
 
 Votre cellulaire et votre réveil doivent être sur le même réseau de maison pour utiliser la page de réglages. C'est voulu, pour votre sécurité : personne ne peut aller jouer dans les réglages de votre réveil depuis une connexion cellulaire, ni depuis un autre réseau comme celui du travail. Si la page ne répond pas, vérifiez d'abord que votre cellulaire est bien sur le Wi-Fi de la maison, pas sur les données cellulaires.
 
+## Les réglages sur le réveil
+
+Tous les réglages se font avec les trois boutons derrière le réveil : **MOINS -**, **PLUS +** et **MODE**, de gauche à droite quand on regarde l'arrière.
+
+Pour entrer dans les réglages, maintenez **MODE** enfoncé environ 2 secondes, jusqu'au bip, puis relâchez. Le mot **Configuration** apparaît en haut de l'écran. Ensuite, chaque appui sur **MODE** fait passer au réglage suivant, et **PLUS +** et **MOINS -** changent la valeur affichée. La valeur en train d'être réglée est dans le carré blanc; les autres restent en bleu. Maintenez PLUS ou MOINS enfoncé pour faire défiler plus vite.
+
+Si vous ne touchez à rien pendant 6 secondes, le réveil retourne tout seul à l'écran de l'heure et garde vos réglages. Pas besoin de confirmer, rien n'est perdu.
+
+Vous sortez des réglages et vous réalisez que vous avez oublié quelque chose, ou que vous voulez changer un réglage? Pas besoin de recommencer le maintien de 2 secondes : dans les 3 secondes qui suivent la sortie des réglages, un appui court sur **MODE** vous ramène directement dans les réglages.
+
+Les réglages défilent toujours dans le même ordre :
+
+### Alarme de semaine
+
+D'abord l'heure, puis les minutes de l'alarme du lundi au vendredi.
+
+![Réglage de l'heure de l'alarme de semaine](images/ecran-menu-alarme-semaine-heure.png)
+
+![Réglage des minutes de l'alarme de semaine](images/ecran-menu-alarme-semaine-minute.png)
+
+### Alarme de fin de semaine
+
+Ensuite l'heure, puis les minutes de l'alarme du samedi et du dimanche. Elle est complètement indépendante de celle de semaine : vous pouvez vous lever tôt la semaine et dormir plus tard la fin de semaine, sans jamais retoucher vos réglages.
+
+![Réglage de l'heure de l'alarme de fin de semaine](images/ecran-menu-alarme-week-end-heure.png)
+
+![Réglage des minutes de l'alarme de fin de semaine](images/ecran-menu-alarme-week-end-minute.png)
+
+### Heure et date manuelles*
+
+Sans Wi-Fi, le réveil vous laisse aussi régler l'heure, les minutes, le jour, le mois et l'année à la main, toujours avec PLUS, MOINS et MODE pour avancer.
+
+\* Ces réglages n'apparaissent que lorsque le Wi-Fi est absent ou que l'heure Internet n'a pas pu être obtenue. Quand l'heure Internet fonctionne, ils sont cachés, parce que le réveil se met à l'heure tout seul. Nous en reparlerons plus loin dans ces instructions, dans la section sans Wi-Fi.
+
+### Température en Celsius ou en Fahrenheit
+
+Choisissez l'unité de la température extérieure affichée en haut de l'écran, avec PLUS ou MOINS.
+
+![Choix Celsius ou Fahrenheit](images/ecran-menu-temperature.png)
+
+### Heures de nuit
+
+Choisissez l'heure où le réveil passe en mode nuit et l'heure où il en sort. Pendant les heures de nuit, l'écran baisse à la luminosité de nuit que vous avez choisie, pour ne pas éclairer la chambre.
+
+![Début des heures de nuit](images/ecran-menu-debut-nuit.png)
+
+![Fin des heures de nuit](images/ecran-menu-fin-nuit.png)
+
+### Luminosité de nuit
+
+Réglez la luminosité de l'écran pendant les heures de nuit, entre 5 et 180. L'écran prend tout de suite la luminosité choisie, comme ça vous voyez le résultat pendant que vous réglez. C'est le dernier réglage : un appui de plus sur MODE, ou 6 secondes sans toucher, et le réveil retourne à l'écran de l'heure.
+
+![Luminosité de nuit](images/ecran-menu-luminosite.png)
+
+Quand l'heure Internet fonctionne, il n'y a aucun réglage d'heure ou de date à faire : le réveil s'en occupe tout seul, partout dans le monde, changements d'heure compris.
+
 1. Derrière le réveil, maintenez le bouton **MODE** enfoncé. Vous entendrez un bip après environ 2 secondes, puis deux bips après environ 5 secondes. Relâchez après les deux bips : le réveil cherche les réseaux Wi-Fi autour de lui.
 2. La liste des réseaux disponibles apparaît. Faites défiler avec **PLUS +** et **MOINS -** jusqu'à votre réseau de maison, puis appuyez sur **MODE** pour le choisir.
 
