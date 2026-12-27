@@ -167,12 +167,15 @@ Quand l'alarme sonne, l'écran clignote et affiche l'heure de l'alarme, pour que
 
 Deux choix, sans chercher de bouton dans le noir :
 
-- **Passez la main au-dessus du réveil** : le capteur infrarouge vous donne un snooze de 9 minutes. L'écran affiche **Snooze** en jaune avec la nouvelle heure, et passé ce délai de 9 minutes, l'alarme sonne à nouveau. Il n'y a aucune limite au nombre de snoozes : tant que vous n'appuyez pas sur STOP, l'alarme repartira toutes les 9 minutes, aussi longtemps que vous passerez la main.
-- **Appuyez sur STOP**, sur le dessus : l'alarme s'arrête pour la journée. Elle reste active pour le lendemain, à la même heure. Vous pouvez appuyer sur STOP à n'importe quel moment, pendant que l'alarme sonne ou pendant la période de snooze : le mot **Snooze** en jaune disparaît et l'affichage revient à la normale.
+**Passez la main au-dessus du réveil** : le capteur infrarouge vous donne un snooze de 9 minutes. L'écran affiche **Snooze** en jaune avec la nouvelle heure, et passé ce délai de 9 minutes, l'alarme sonne à nouveau. Il n'y a aucune limite au nombre de snoozes : tant que vous n'appuyez pas sur STOP, l'alarme repartira toutes les 9 minutes, aussi longtemps que vous passerez la main.
 
 ![Message snooze](images/ecran-snooze-message.png)
 
 ![Écran pendant le snooze](images/ecran-snooze.png)
+
+**Appuyez sur STOP**, sur le dessus : l'alarme s'arrête pour la journée. Elle reste active pour le lendemain, à la même heure. Vous pouvez appuyer sur STOP à n'importe quel moment, pendant que l'alarme sonne ou pendant la période de snooze : le mot **Snooze** en jaune disparaît et l'affichage revient à la normale.
+
+![Alarme coupée avec STOP](images/ecran-alarme-coupee.png)
 
 Pendant le snooze, les menus de réglages sont bloqués exprès : on ne change pas ses réglages à moitié endormi. Le seul bouton qui répond, c'est STOP, pour arrêter l'alarme pour la journée. Une fois STOP appuyé et l'affichage revenu à la normale, les réglages redeviennent accessibles comme d'habitude.
 
