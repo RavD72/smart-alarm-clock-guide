@@ -216,3 +216,55 @@ Pendant une panne de courant, passer la main ne donne pas de snooze. C'est voulu
 ### Quand le courant revient
 
 Dès que le courant revient, le réveil rallume son écran, se reconnecte tout seul à votre Wi-Fi, remet l'heure Internet et la température à jour, et recharge sa batterie. Vous n'avez rien à toucher, aucun réglage n'est perdu, et vos alarmes restent exactement comme vous les aviez laissées.
+
+## Les réglages depuis votre cellulaire
+
+Votre réveil a sa propre page de réglages, accessible depuis le navigateur de votre cellulaire. Aucune application à installer, aucun compte à créer, aucun mot de passe à retenir.
+
+### Trouver l'adresse de votre réveil
+
+Chaque réveil a sa propre adresse, comme `reveil-xxxx.local`. C'est ce qui permet d'avoir deux réveils dans la même maison, chacun avec ses réglages, sans jamais les mélanger.
+
+Pour voir l'adresse du vôtre, derrière le réveil, maintenez **MODE** environ 5 secondes, jusqu'aux deux bips, puis relâchez. La liste des réseaux Wi-Fi apparaît, et l'adresse de votre réveil est écrite en mauve sous la liste, avec son adresse IP. Notez l'adresse en `reveil-xxxx.local`, puis appuyez sur **STOP** pour sortir sans rien changer, ou ne touchez à rien : le réveil sortira tout seul de la liste après quelques secondes, sans rien changer non plus.
+
+Sur votre cellulaire, ouvrez votre navigateur et écrivez cette adresse dans la barre d'adresse, par exemple `reveil-a1b2.local`, puis validez. La page de réglages de votre réveil s'ouvre.
+
+Votre cellulaire et votre réveil doivent être sur le même réseau de maison pour utiliser la page de réglages. C'est voulu, pour votre sécurité : personne ne peut aller jouer dans les réglages de votre réveil depuis une connexion cellulaire, ni depuis un autre réseau comme celui du travail. Si la page ne répond pas, vérifiez d'abord que votre cellulaire est bien sur le Wi-Fi de la maison, pas sur les données cellulaires. Un réseau fiable et une bonne connexion aident aussi la page à répondre vite.
+
+Votre navigateur peut afficher un petit triangle d'avertissement à côté de l'adresse. C'est normal : la page de votre réveil est une page locale de votre maison, pas un site Internet avec certificat. Aucun mot de passe et aucune donnée personnelle ne circulent sur cette page, seulement vos heures d'alarme.
+
+### Mettre un raccourci sur l'écran d'accueil
+
+Pour ne plus jamais retaper l'adresse, mettez la page en raccourci sur l'écran d'accueil de votre cellulaire, comme une application.
+
+Sur Android, avec Chrome : ouvrez la page du réveil, touchez les trois points en haut à droite, puis **Ajouter à l'écran d'accueil**. Donnez-lui un nom, par exemple **Réveil**, et confirmez.
+
+Sur iPhone, avec Safari : ouvrez la page du réveil, touchez le bouton de partage, puis **Sur l'écran d'accueil**. Donnez-lui un nom, par exemple **Réveil**, et confirmez.
+
+La façon de faire peut différer légèrement selon la marque, le modèle ou la version de votre cellulaire, mais le principe reste le même : ouvrir la page, puis choisir l'option pour l'ajouter à l'écran d'accueil.
+
+Ensuite, un seul toucher sur l'icône ouvre vos réglages, comme une application, sans rien installer.
+
+### Utiliser la page
+
+La page a quatre gros boutons en haut : **ALARME SEMAINE**, **ALARME WEEK-END**, **HEURES DE NUIT** et **LUMINOSITÉ**. Touchez celui que vous voulez régler; il devient jaune et ses réglages apparaissent en dessous. Chaque changement est appliqué et sauvegardé tout de suite, il n'y a aucun bouton de confirmation à chercher.
+
+Pour les alarmes, les boutons **H +** et **M +** augmentent l'heure et les minutes, **H -** et **M -** les diminuent. Le gros bouton **ACTIVE** ou **INACTIVE** en dessous active ou désactive l'alarme affichée. Vert veut dire active, rouge veut dire inactive, comme les lettres sur le réveil.
+
+![Alarme de semaine inactive sur le cellulaire](images/cellulaire-alarme-semaine-inactive.png)
+
+![Alarme de semaine active sur le cellulaire](images/cellulaire-alarme-semaine-active.png)
+
+![Alarme de fin de semaine inactive sur le cellulaire](images/cellulaire-alarme-week-end-inactive.png)
+
+![Alarme de fin de semaine active sur le cellulaire](images/cellulaire-alarme-week-end-active.png)
+
+Pour les heures de nuit, **DEB +** et **DEB -** règlent l'heure où le réveil passe en mode nuit, et **FIN +** et **FIN -** l'heure où il en sort.
+
+![Heures de nuit sur le cellulaire](images/cellulaire-heures-de-nuit.png)
+
+Pour la luminosité de nuit, les boutons **+** et **-** règlent la luminosité de l'écran pendant les heures de nuit, et le réveil prend tout de suite la luminosité choisie pour que vous voyiez le résultat.
+
+![Luminosité de nuit sur le cellulaire](images/cellulaire-luminosite.png)
+
+En bas de la page, le bouton **MODE D'EMPLOI** vous amène directement à ces instructions, chaque fois que vous en avez besoin.
