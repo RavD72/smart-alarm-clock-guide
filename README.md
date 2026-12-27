@@ -60,6 +60,21 @@ Un réseau fiable et une bonne connexion sont nécessaires pour l'heure automati
 
 Votre cellulaire et votre réveil doivent être sur le même réseau de maison pour utiliser la page de réglages. C'est voulu, pour votre sécurité : personne ne peut aller jouer dans les réglages de votre réveil depuis une connexion cellulaire, ni depuis un autre réseau comme celui du travail. Si la page ne répond pas, vérifiez d'abord que votre cellulaire est bien sur le Wi-Fi de la maison, pas sur les données cellulaires.
 
+1. Derrière le réveil, maintenez le bouton **MODE** enfoncé. Vous entendrez un bip après environ 2 secondes, puis deux bips après environ 5 secondes. Relâchez après les deux bips : le réveil cherche les réseaux Wi-Fi autour de lui.
+2. La liste des réseaux disponibles apparaît. Faites défiler avec **PLUS +** et **MOINS -** jusqu'à votre réseau de maison, puis appuyez sur **MODE** pour le choisir.
+
+![Liste des réseaux Wi-Fi](images/ecran-liste-wifi.png)
+
+3. Entrez le mot de passe de votre Wi-Fi. **PLUS +** et **MOINS -** font défiler les caractères, **MODE** ajoute le caractère affiché dans le carré blanc, et **STOP**, sur le dessus, valide le mot de passe quand il est complet.
+
+![Entrée du mot de passe Wi-Fi](images/ecran-mot-de-passe-wifi.png)
+
+4. Le réveil se connecte, va chercher l'heure sur Internet et se met à l'heure tout seul, avec le bon fuseau horaire et les changements d'heure automatiques. L'icône Wi-Fi devient verte et la température extérieure apparaît en haut de l'écran.
+
+Vous avez 15 secondes sans toucher aux boutons pendant la liste des réseaux et le mot de passe; passé ce délai, le réveil retourne à l'écran de l'heure sans rien changer. Recommencez simplement l'étape 1. Si la connexion échoue, vérifiez le mot de passe et assurez-vous d'avoir choisi un réseau 2,4 GHz, puis recommencez.
+
+Une fois connecté, le réveil retient votre réseau. Après une panne de courant ou un redémarrage, il se reconnecte tout seul et remet l'heure et la température à jour sans que vous touchiez à rien.
+
 ## Les réglages sur le réveil
 
 Tous les réglages se font avec les trois boutons derrière le réveil : **MOINS -**, **PLUS +** et **MODE**, de gauche à droite quand on regarde l'arrière.
@@ -115,18 +130,3 @@ Réglez la luminosité de l'écran pendant les heures de nuit, entre 5 et 180. L
 ![Luminosité de nuit](images/ecran-menu-luminosite.png)
 
 Quand l'heure Internet fonctionne, il n'y a aucun réglage d'heure ou de date à faire : le réveil s'en occupe tout seul, partout dans le monde, changements d'heure compris.
-
-1. Derrière le réveil, maintenez le bouton **MODE** enfoncé. Vous entendrez un bip après environ 2 secondes, puis deux bips après environ 5 secondes. Relâchez après les deux bips : le réveil cherche les réseaux Wi-Fi autour de lui.
-2. La liste des réseaux disponibles apparaît. Faites défiler avec **PLUS +** et **MOINS -** jusqu'à votre réseau de maison, puis appuyez sur **MODE** pour le choisir.
-
-![Liste des réseaux Wi-Fi](images/ecran-liste-wifi.png)
-
-3. Entrez le mot de passe de votre Wi-Fi. **PLUS +** et **MOINS -** font défiler les caractères, **MODE** ajoute le caractère affiché dans le carré blanc, et **STOP**, sur le dessus, valide le mot de passe quand il est complet.
-
-![Entrée du mot de passe Wi-Fi](images/ecran-mot-de-passe-wifi.png)
-
-4. Le réveil se connecte, va chercher l'heure sur Internet et se met à l'heure tout seul, avec le bon fuseau horaire et les changements d'heure automatiques. L'icône Wi-Fi devient verte et la température extérieure apparaît en haut de l'écran.
-
-Vous avez 15 secondes sans toucher aux boutons pendant la liste des réseaux et le mot de passe; passé ce délai, le réveil retourne à l'écran de l'heure sans rien changer. Recommencez simplement l'étape 1. Si la connexion échoue, vérifiez le mot de passe et assurez-vous d'avoir choisi un réseau 2,4 GHz, puis recommencez.
-
-Une fois connecté, le réveil retient votre réseau. Après une panne de courant ou un redémarrage, il se reconnecte tout seul et remet l'heure et la température à jour sans que vous touchiez à rien.
