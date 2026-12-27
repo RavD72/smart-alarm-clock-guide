@@ -45,3 +45,30 @@ Gardez toujours le dessus du capteur libre. Rien ne doit flotter, pendre ou boug
 ![L'arrière du réveil](images/reveil-derriere-annote.webp)
 
 Derrière, trois boutons servent aux réglages. De gauche à droite, quand on regarde l'arrière du réveil : **MOINS -**, **PLUS +** et **MODE**. MODE fait avancer d'un réglage à l'autre, PLUS et MOINS changent la valeur affichée. Ils sont derrière exprès : on ne les accroche pas par accident, et le bouton qu'on utilise tous les jours, STOP, reste sur le dessus, sous la main.
+
+## Première installation
+
+Posez le réveil à sa place, capteur infrarouge libre vers le haut, puis branchez-le. Au premier démarrage, les alarmes sont inactives : les lettres des jours sont rouges et aucune alarme ne sonnera tant que vous ne l'aurez pas activée. Si l'écran affiche **HEURE A REGLER** en orange, c'est normal : le réveil ne connaît pas encore l'heure, il attend votre Wi-Fi.
+
+![HEURE A REGLER au premier démarrage](images/ecran-heure-a-regler.png)
+
+### Connecter le Wi-Fi de la maison
+
+Le réveil se connecte au Wi-Fi **2,4 GHz** seulement. Il ne voit pas les réseaux 5 GHz. Si votre modem ou votre routeur choisit les bandes tout seul et pousse les appareils vers le 5 GHz, vous devrez peut-être séparer les bandes 2,4 GHz et 5 GHz dans ses réglages, puis connecter le réveil sur le 2,4 GHz. Votre cellulaire peut rester sur le 5 GHz si c'est le même réseau de maison.
+
+Un réseau fiable et une bonne connexion sont nécessaires pour l'heure automatique, la température et la page cellulaire. Si le signal est faible à l'endroit où le réveil est posé, rapprochez-le du routeur pour la première connexion.
+
+1. Derrière le réveil, maintenez le bouton **MODE** enfoncé. Vous entendrez un bip après environ 2 secondes, puis deux bips après environ 5 secondes. Relâchez après les deux bips : le réveil cherche les réseaux Wi-Fi autour de lui.
+2. La liste des réseaux disponibles apparaît. Faites défiler avec **PLUS +** et **MOINS -** jusqu'à votre réseau de maison, puis appuyez sur **MODE** pour le choisir.
+
+![Liste des réseaux Wi-Fi](images/ecran-liste-wifi.png)
+
+3. Entrez le mot de passe de votre Wi-Fi. **PLUS +** et **MOINS -** font défiler les caractères, **MODE** ajoute le caractère affiché dans le carré blanc, et **STOP**, sur le dessus, valide le mot de passe quand il est complet.
+
+![Entrée du mot de passe Wi-Fi](images/ecran-mot-de-passe-wifi.png)
+
+4. Le réveil se connecte, va chercher l'heure sur Internet et se met à l'heure tout seul, avec le bon fuseau horaire et les changements d'heure automatiques. L'icône Wi-Fi devient verte et la température extérieure apparaît en haut de l'écran.
+
+Vous avez 15 secondes sans toucher aux boutons pendant la liste des réseaux et le mot de passe; passé ce délai, le réveil retourne à l'écran de l'heure sans rien changer. Recommencez simplement l'étape 1. Si la connexion échoue, vérifiez le mot de passe et assurez-vous d'avoir choisi un réseau 2,4 GHz, puis recommencez.
+
+Une fois connecté, le réveil retient votre réseau. Après une panne de courant ou un redémarrage, il se reconnecte tout seul et remet l'heure et la température à jour sans que vous touchiez à rien.
