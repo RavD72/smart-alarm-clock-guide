@@ -184,3 +184,35 @@ Si personne ne répond, l'alarme sonne 1 minute, se repose 1 minute, et recommen
 ### Voir l'heure la nuit
 
 Pendant les heures de nuit, l'écran est ajusté à votre luminosité de nuit pour votre confort. Pour voir l'heure clairement sans allumer la lampe, passez simplement la main au-dessus du réveil : l'écran s'éclaire plus fort un moment, puis retourne tout seul à sa luminosité de nuit. Aucun bouton à chercher dans le noir.
+
+## En cas de panne de courant
+
+Une panne de courant ne vous fera pas manquer votre réveil. Le réveil a sa propre batterie rechargeable à l'intérieur, et il continue de garder l'heure et de sonner à l'heure prévue, même si la panne dure toute la nuit.
+
+### Ce qui se passe pendant la panne
+
+Pour économiser sa batterie, le réveil éteint son écran et coupe son Wi-Fi pendant la panne. C'est normal : l'écran noir ne veut pas dire que le réveil est arrêté. La température extérieure disparaît aussi, parce qu'elle vient d'Internet.
+
+Votre alarme, elle, reste armée. À l'heure prévue, le réveil se réveille tout seul et sonne comme d'habitude, avec l'écran qui clignote.
+
+### Voir l'heure pendant la panne
+
+Passez simplement la main au-dessus du réveil : le capteur infrarouge réveille l'écran pendant 3 secondes, le temps de voir l'heure, puis l'écran s'éteint de nouveau tout seul pour économiser la batterie. Aucun bouton à chercher dans le noir, même pendant une panne.
+
+### Régler vos alarmes pendant la panne
+
+Vous pouvez quand même ajuster vos alarmes pendant une panne. Passez la main au-dessus du réveil pour allumer l'écran, puis, pendant qu'il est allumé, maintenez le bouton **MODE**, derrière le réveil, environ 2 secondes jusqu'au bip, puis relâchez. Le réveil entre directement dans les réglages des alarmes, sans chercher de Wi-Fi.
+
+Pendant une panne, seuls les réglages des alarmes et de l'heure sont accessibles : l'heure et les minutes de l'alarme de semaine, puis l'heure et les minutes de l'alarme de fin de semaine, puis l'heure et les minutes du réveil lui-même. **MODE** fait passer au réglage suivant, **PLUS +** et **MOINS -** changent la valeur. La date et les autres réglages attendront le retour du courant : pendant une panne, c'est l'heure juste qui compte pour sonner à temps. Si le réveil affichait **HEURE A REGLER** parce qu'il n'avait jamais eu de Wi-Fi, réglez l'heure ici : le message disparaît dès que l'heure est réglée, et votre alarme sonnera à la bonne heure.
+
+Pour activer ou désactiver une alarme pendant la panne, appuyez simplement sur **STOP**, sur le dessus, pendant que vous êtes dans les réglages de cette alarme : dans l'alarme de semaine, STOP active ou désactive l'alarme de semaine; dans l'alarme de fin de semaine, STOP active ou désactive celle de fin de semaine. Pas besoin de tenir le bouton. Le message de confirmation apparaît, puis le réveil revient au même réglage pour que vous puissiez continuer.
+
+Quand vous avez terminé, continuez d'appuyer sur MODE jusqu'à sortir des réglages, ou ne touchez à rien pendant 6 secondes : le réveil sauvegarde vos réglages, éteint son écran et se rendort pour économiser sa batterie. Votre alarme sonnera à la nouvelle heure.
+
+### Le snooze est volontairement désactivé
+
+Pendant une panne de courant, passer la main ne donne pas de snooze. C'est voulu : si le courant manque, vous devez vous lever et constater le problème au lieu de vous rendormir sans le savoir. Appuyez sur STOP, sur le dessus, pour arrêter l'alarme pour la journée. Elle reste active pour le lendemain, comme d'habitude.
+
+### Quand le courant revient
+
+Dès que le courant revient, le réveil rallume son écran, se reconnecte tout seul à votre Wi-Fi, remet l'heure Internet et la température à jour, et recharge sa batterie. Vous n'avez rien à toucher, aucun réglage n'est perdu, et vos alarmes restent exactement comme vous les aviez laissées.
