@@ -58,6 +58,8 @@ Le réveil se connecte au Wi-Fi **2,4 GHz** seulement. Il ne voit pas les résea
 
 Un réseau fiable et une bonne connexion sont nécessaires pour l'heure automatique, la température et la page cellulaire. Si le signal est faible à l'endroit où le réveil est posé, rapprochez-le du routeur pour la première connexion.
 
+Votre cellulaire et votre réveil doivent être sur le même réseau de maison pour utiliser la page de réglages. C'est voulu, pour votre sécurité : personne ne peut aller jouer dans les réglages de votre réveil depuis une connexion cellulaire, ni depuis un autre réseau comme celui du travail. Si la page ne répond pas, vérifiez d'abord que votre cellulaire est bien sur le Wi-Fi de la maison, pas sur les données cellulaires.
+
 1. Derrière le réveil, maintenez le bouton **MODE** enfoncé. Vous entendrez un bip après environ 2 secondes, puis deux bips après environ 5 secondes. Relâchez après les deux bips : le réveil cherche les réseaux Wi-Fi autour de lui.
 2. La liste des réseaux disponibles apparaît. Faites défiler avec **PLUS +** et **MOINS -** jusqu'à votre réseau de maison, puis appuyez sur **MODE** pour le choisir.
 
