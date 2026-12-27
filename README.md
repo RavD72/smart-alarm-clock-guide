@@ -15,3 +15,33 @@ Ses réglages sont gardés en mémoire, il surveille lui-même sa santé et se c
 Même ce mode d'emploi a été pensé autrement : pas de livret épais qu'on lit une fois et qu'on jette. Il vit en ligne, toujours à jour, accessible de votre cellulaire ou de votre ordinateur, et directement depuis le bouton MODE D'EMPLOI sur votre cellulaire. Moins de papier gaspillé, moins d'arbres coupés pour des instructions que personne ne relit.
 
 Simple à utiliser, difficile à prendre en défaut, fait pour durer : c'est un réveil qui travaille pour vous, jour et nuit.
+
+## Votre réveil en un coup d'œil
+
+![Le réveil vu de devant](images/reveil-devant.webp)
+
+De devant, tout est simple : un écran, aucune commande à chercher. La température extérieure est en haut, l'heure en gros chiffres rouges au centre, la date juste en dessous, puis l'heure de la prochaine alarme. Tout en bas, les lettres **D L M M J V S** représentent les jours de la semaine, du dimanche au samedi.
+
+Une lettre verte veut dire que l'alarme de ce jour est active. Une lettre rouge veut dire qu'elle est inactive. Dans l'exemple ci-dessus, l'alarme de semaine est active du lundi au vendredi, et celle de la fin de semaine est inactive le dimanche et le samedi.
+
+L'heure de l'alarme affichée est toujours la prochaine qui sonnera. Si elle est écrite en vert, elle est active. Si elle est écrite en rouge, aucune alarme ne sonnera. Pendant un snooze, l'écran affiche plutôt **Snooze** en jaune, avec l'heure à laquelle l'alarme sonnera de nouveau.
+
+![L'écran principal](images/ecran-principal.png)
+
+Dans le coin supérieur droit, deux petits témoins vous disent si tout va bien. L'icône Wi-Fi verte confirme que l'heure Internet est synchronisée. Si elle est grise, le réveil n'a pas l'heure Internet pour le moment : la température disparaît, mais l'heure et l'alarme continuent normalement. Le mot **RTC** en vert confirme que l'horloge interne est en santé. S'il devient gris et barré en rouge, l'horloge interne a un problème.
+
+![Icône Wi-Fi grise](images/ecran-icone-wifi-grise.png)
+
+![RTC gris barré en rouge](images/ecran-icone-rtc-grise.png)
+
+### Les boutons et le capteur
+
+![Le dessus du réveil](images/reveil-dessus-angle-annote.webp)
+
+Sur le dessus se trouve le gros bouton **STOP**, facile à trouver même dans le noir. Dans le coin du dessus, le capteur infrarouge surveille le passage de votre main : c'est lui qui vous donne le snooze le matin et qui éclaire l'écran la nuit quand vous passez la main au-dessus.
+
+Gardez toujours le dessus du capteur libre. Rien ne doit flotter, pendre ou bouger au-dessus du réveil — rideau, fil, décoration ou animal qui passe — parce que pour le capteur, c'est comme une main qui passe : il peut déclencher un snooze si l'alarme est en train de sonner, ou éclairer l'écran sans raison. Posez le réveil dans un endroit dégagé, capteur libre vers le haut.
+
+![L'arrière du réveil](images/reveil-derriere-annote.webp)
+
+Derrière, trois boutons servent aux réglages. De gauche à droite, quand on regarde l'arrière du réveil : **MOINS -**, **PLUS +** et **MODE**. MODE fait avancer d'un réglage à l'autre, PLUS et MOINS changent la valeur affichée. Ils sont derrière exprès : on ne les accroche pas par accident, et le bouton qu'on utilise tous les jours, STOP, reste sur le dessus, sous la main.
