@@ -268,3 +268,25 @@ Pour la luminosité de nuit, les boutons **+** et **-** règlent la luminosité 
 ![Luminosité de nuit sur le cellulaire](images/cellulaire-luminosite.png)
 
 En bas de la page, le bouton **MODE D'EMPLOI** vous amène directement à ces instructions, chaque fois que vous en avez besoin.
+
+## Partout dans le monde, sans rien régler
+
+Emportez votre réveil en voyage, déménagez, changez de fuseau horaire : dès qu'il est branché et connecté au Wi-Fi, il trouve tout seul où il est sur la planète et se met à l'heure locale. Le changement d'heure, au printemps comme à l'automne, se fait aussi tout seul, pendant que vous dormez. Vous n'avez jamais à avancer ou reculer l'heure vous-même.
+
+La température extérieure affichée est celle de l'endroit où se trouve le réveil. En voyage, elle devient automatiquement celle de votre destination.
+
+Pour que tout ça fonctionne, le réveil a besoin d'un réseau Wi-Fi fiable et d'une bonne connexion Internet. Sans Internet, il garde l'heure qu'il avait déjà et continue de sonner normalement; il se remettra à jour tout seul dès que la connexion reviendra.
+
+## Sans Wi-Fi : régler l'heure à la main
+
+Votre réveil fonctionne aussi sans Wi-Fi. Sans réseau, il garde son heure, sonne à l'heure prévue, et vous réglez tout avec les boutons derrière. Seules la température extérieure et la page de réglages sur le cellulaire ont besoin du Wi-Fi.
+
+Si le réveil n'a jamais eu l'heure, par exemple à la première utilisation sans Wi-Fi, il affiche **HEURE A REGLER** en orange à la place de la date. C'est sa façon de vous dire honnêtement qu'il ne connaît pas encore l'heure, plutôt que d'afficher n'importe quoi.
+
+![Heure à régler](images/ecran-heure-a-regler.png)
+
+Pour régler l'heure et la date à la main, derrière le réveil, maintenez **MODE** environ 2 secondes jusqu'au bip, puis relâchez. Après les réglages des alarmes, le réveil vous proposera l'heure, les minutes, puis la date complète : jour, mois et année. **MODE** fait passer au réglage suivant, **PLUS +** et **MOINS -** changent la valeur. Ces réglages n'apparaissent que lorsque le réveil n'a pas reçu l'heure par Internet; dès que le Wi-Fi lui donne l'heure juste, ils disparaissent des menus, parce qu'il n'y a plus rien à régler à la main.
+
+Dès que l'heure est réglée, à la main ou par le Wi-Fi, le message **HEURE A REGLER** disparaît et la date s'affiche normalement.
+
+Même sans Wi-Fi, la date avance toute seule, mois après mois, année après année, et le réveil connaît les années bissextiles : février aura 29 jours les années où il le faut, et jamais un 30 février.
