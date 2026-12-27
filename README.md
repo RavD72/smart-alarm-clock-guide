@@ -130,3 +130,54 @@ Réglez la luminosité de l'écran pendant les heures de nuit, entre 5 et 180. L
 ![Luminosité de nuit](images/ecran-menu-luminosite.png)
 
 Quand l'heure Internet fonctionne, il n'y a aucun réglage d'heure ou de date à faire : le réveil s'en occupe tout seul, partout dans le monde, changements d'heure compris.
+
+## Activer, arrêter et snoozer l'alarme
+
+Régler l'heure d'une alarme et l'activer sont deux choses différentes. Une alarme réglée mais inactive ne sonnera pas : c'est ce qui vous permet de garder vos heures en mémoire pendant les vacances, par exemple, sans les effacer.
+
+### Activer ou désactiver avec STOP
+
+Tout se fait avec le gros bouton **STOP** sur le dessus, depuis l'écran de l'heure :
+
+Maintenez STOP environ **2 secondes**, jusqu'au premier bip, puis relâchez tout de suite : l'alarme de **semaine** s'active ou se désactive.
+
+![Semaine active](images/ecran-semaine-active.png)
+
+![Semaine inactive](images/ecran-semaine-inactive.png)
+
+Pour la **fin de semaine**, continuez de tenir STOP après le premier bip, jusqu'à environ **5 secondes** et aux deux bips, puis relâchez : l'alarme de fin de semaine s'active ou se désactive. Ne relâchez pas au premier bip, sinon c'est l'alarme de semaine que vous changerez.
+
+![Fin de semaine active](images/ecran-week-end-actif.png)
+
+![Fin de semaine inactive](images/ecran-week-end-inactif.png)
+
+L'écran confirme tout de suite votre choix, avec l'heure de l'alarme concernée.
+
+Vérifiez ensuite les lettres des jours en bas de l'écran : vertes pour les jours où l'alarme sonnera, rouges pour les jours où elle ne sonnera pas. L'heure affichée en vert est la prochaine alarme qui sonnera; si elle est en rouge, aucune alarme n'est active.
+
+![Lettres des jours vertes et rouges](images/ecran-principal.png)
+
+Sur cet exemple, les lettres du lundi au vendredi sont vertes, donc l'alarme de semaine sonnera, et celles du dimanche et du samedi sont rouges, donc l'alarme de fin de semaine ne sonnera pas.
+
+### Quand l'alarme sonne
+
+![L'alarme sonne](images/ecran-alarme-sonne.png)
+
+Quand l'alarme sonne, l'écran clignote et affiche l'heure de l'alarme, pour que vous sachiez tout de suite quelle alarme vous réveille.
+
+Deux choix, sans chercher de bouton dans le noir :
+
+- **Passez la main au-dessus du réveil** : le capteur infrarouge vous donne un snooze de 9 minutes. L'écran affiche **Snooze** en jaune avec la nouvelle heure, et passé ce délai de 9 minutes, l'alarme sonne à nouveau. Il n'y a aucune limite au nombre de snoozes : tant que vous n'appuyez pas sur STOP, l'alarme repartira toutes les 9 minutes, aussi longtemps que vous passerez la main.
+- **Appuyez sur STOP**, sur le dessus : l'alarme s'arrête pour la journée. Elle reste active pour le lendemain, à la même heure. Vous pouvez appuyer sur STOP à n'importe quel moment, pendant que l'alarme sonne ou pendant la période de snooze : le mot **Snooze** en jaune disparaît et l'affichage revient à la normale.
+
+![Message snooze](images/ecran-snooze-message.png)
+
+![Écran pendant le snooze](images/ecran-snooze.png)
+
+Pendant le snooze, les menus de réglages sont bloqués exprès : on ne change pas ses réglages à moitié endormi. Le seul bouton qui répond, c'est STOP, pour arrêter l'alarme pour la journée. Une fois STOP appuyé et l'affichage revenu à la normale, les réglages redeviennent accessibles comme d'habitude.
+
+Si personne ne répond, l'alarme sonne 1 minute, se repose 1 minute, et recommence, jusqu'à 3 sonneries en tout. Après ça, elle abandonne pour la journée et reste active pour le lendemain.
+
+### Voir l'heure la nuit
+
+Pendant les heures de nuit, l'écran est ajusté à votre luminosité de nuit pour votre confort. Pour voir l'heure clairement sans allumer la lampe, passez simplement la main au-dessus du réveil : l'écran s'éclaire plus fort un moment, puis retourne tout seul à sa luminosité de nuit. Aucun bouton à chercher dans le noir.
