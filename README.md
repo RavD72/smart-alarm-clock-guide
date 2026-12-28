@@ -251,6 +251,8 @@ Pour la luminosité de nuit, les boutons **+** et **-** règlent la luminosité 
 
 En bas de la page, le bouton **MODE D'EMPLOI** vous amène directement à ces instructions, chaque fois que vous en avez besoin.
 
+Si la page de réglage répond lentement ou semble figée, c'est presque toujours le signal Wi-Fi qui est faible à l'endroit où se trouve le réveil. Rapprochez le réveil du routeur, ou ajoutez un répéteur Wi-Fi. En attendant, les boutons du réveil continuent de fonctionner normalement : vous pouvez régler vos alarmes directement sur l'appareil.
+
 ## Partout dans le monde, sans rien régler
 
 Emportez votre réveil en voyage, déménagez, changez de fuseau horaire : dès qu'il est branché et connecté au Wi-Fi, il trouve tout seul où il est sur la planète et se met à l'heure locale. Le changement d'heure, au printemps comme à l'automne, se fait aussi tout seul, pendant que vous dormez. Vous n'avez jamais à avancer ou reculer l'heure vous-même.
