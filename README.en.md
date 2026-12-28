@@ -24,7 +24,7 @@ Simple to use, hard to catch off guard, built to last: this is an alarm clock th
 
 From the front, everything is simple: one screen, no controls to search for. The outdoor temperature is at the top, the time in large red digits in the centre, the date just below it, then the time of the next alarm. At the very bottom, the letters **S M T W T F S** stand for the days of the week, from Sunday to Saturday.
 
-A green letter means that day's alarm is on. A red letter means it is off. In the example above, the weekday alarm is on from Monday to Friday, and the weekend alarm is off on Sunday and Saturday.
+A green letter means that day's alarm is on. A red letter means it is off. The letter framed in white is today: at a glance, you know what day it is. In the example above, the weekday alarm is on from Monday to Friday, and the weekend alarm is off on Sunday and Saturday.
 
 The alarm time shown is always the next one that will ring. If it is written in green, it is on. If it is written in red, no alarm will ring. During a snooze, the screen instead shows **Snooze** in yellow, with the time at which the alarm will ring again.
 
@@ -149,7 +149,7 @@ For the **weekend**, keep holding STOP after the first beep, until about **5 sec
 
 The screen confirms your choice right away, with the time of the alarm concerned.
 
-Then check the day letters at the bottom of the screen: green for the days when the alarm will ring, red for the days when it will not. The time shown in green is the next alarm that will ring; if it is red, no alarm is on.
+Then check the day letters at the bottom of the screen: green for the days when the alarm will ring, red for the days when it will not. The letter framed in white is today. The time shown in green is the next alarm that will ring; if it is red, no alarm is on.
 
 <img src="images/ecran-principal-en.png" alt="Green and red day letters" width="210">
 
@@ -285,7 +285,7 @@ Even without Wi-Fi, the date advances on its own, month after month, year after 
 
 ## It remembers everything, and it takes care of itself
 
-Your settings are kept in the clock's memory: your weekday and weekend alarms, on or off, your night hours, your brightness, your choice of degrees Celsius or Fahrenheit, and your Wi-Fi network. Unplug it, move it to another room, leave it without power during an outage: when it comes back, everything is exactly as you left it. You never have to start over.
+Your settings are kept in the clock's memory: your weekday and weekend alarms, on or off, your night hours, your brightness, your choice of degrees Celsius or Fahrenheit, the language you chose, and your Wi-Fi network. Unplug it, move it to another room, leave it without power during an outage: when it comes back, everything is exactly as you left it. You never have to start over.
 
 The clock also watches over its own operation. If something gets stuck inside, it restarts on its own, without losing your settings or your alarm. And from time to time, only when the moment is safe, never during the night, never while an alarm is ringing or during a snooze, it may do a small maintenance restart of its memory. It takes a few seconds, your settings and your alarm are kept, and you have nothing to do. That is its way of staying reliable year after year, without you having to think about it.
 

@@ -24,7 +24,7 @@ Simple à utiliser, difficile à prendre en défaut, fait pour durer : c'est un 
 
 De devant, tout est simple : un écran, aucune commande à chercher. La température extérieure est en haut, l'heure en gros chiffres rouges au centre, la date juste en dessous, puis l'heure de la prochaine alarme. Tout en bas, les lettres **D L M M J V S** représentent les jours de la semaine, du dimanche au samedi.
 
-Une lettre verte veut dire que l'alarme de ce jour est active. Une lettre rouge veut dire qu'elle est inactive. Dans l'exemple ci-dessus, l'alarme de semaine est active du lundi au vendredi, et celle de la fin de semaine est inactive le dimanche et le samedi.
+Une lettre verte veut dire que l'alarme de ce jour est active. Une lettre rouge veut dire qu'elle est inactive. La lettre encadrée en blanc, c'est aujourd'hui : en un coup d'œil, vous savez quel jour on est. Dans l'exemple ci-dessus, l'alarme de semaine est active du lundi au vendredi, et celle de la fin de semaine est inactive le dimanche et le samedi.
 
 L'heure de l'alarme affichée est toujours la prochaine qui sonnera. Si elle est écrite en vert, elle est active. Si elle est écrite en rouge, aucune alarme ne sonnera. Pendant un snooze, l'écran affiche plutôt **Snooze** en jaune, avec l'heure à laquelle l'alarme sonnera de nouveau.
 
@@ -149,7 +149,7 @@ Pour la **fin de semaine**, continuez de tenir STOP après le premier bip, jusqu
 
 L'écran confirme tout de suite votre choix, avec l'heure de l'alarme concernée.
 
-Vérifiez ensuite les lettres des jours en bas de l'écran : vertes pour les jours où l'alarme sonnera, rouges pour les jours où elle ne sonnera pas. L'heure affichée en vert est la prochaine alarme qui sonnera; si elle est en rouge, aucune alarme n'est active.
+Vérifiez ensuite les lettres des jours en bas de l'écran : vertes pour les jours où l'alarme sonnera, rouges pour les jours où elle ne sonnera pas. La lettre encadrée en blanc, c'est aujourd'hui. L'heure affichée en vert est la prochaine alarme qui sonnera; si elle est en rouge, aucune alarme n'est active.
 
 <img src="images/ecran-principal.png" alt="Lettres des jours vertes et rouges" width="210">
 
@@ -285,7 +285,7 @@ Même sans Wi-Fi, la date avance toute seule, mois après mois, année après an
 
 ## Il se souvient de tout, et il s'entretient tout seul
 
-Vos réglages sont gardés dans la mémoire du réveil : vos alarmes de semaine et de fin de semaine, activées ou non, vos heures de nuit, votre luminosité, votre choix de degrés Celsius ou Fahrenheit, et votre réseau Wi-Fi. Débranchez-le, déplacez-le dans une autre pièce, laissez-le sans courant pendant une panne : au retour, tout est exactement comme vous l'aviez laissé. Vous n'avez jamais à tout recommencer.
+Vos réglages sont gardés dans la mémoire du réveil : vos alarmes de semaine et de fin de semaine, activées ou non, vos heures de nuit, votre luminosité, votre choix de degrés Celsius ou Fahrenheit, la langue que vous avez choisie, et votre réseau Wi-Fi. Débranchez-le, déplacez-le dans une autre pièce, laissez-le sans courant pendant une panne : au retour, tout est exactement comme vous l'aviez laissé. Vous n'avez jamais à tout recommencer.
 
 Le réveil surveille aussi son propre fonctionnement. Si quelque chose se bloque à l'intérieur, il redémarre tout seul, sans perdre vos réglages ni votre alarme. Et de temps en temps, seulement quand le moment est sans danger, jamais pendant la nuit, jamais pendant qu'une alarme sonne ou pendant un snooze, il peut faire un petit redémarrage d'entretien de sa mémoire. Ça prend quelques secondes, vos réglages et votre alarme sont conservés, et vous n'avez rien à faire. C'est sa façon de rester fiable année après année, sans que vous ayez à y penser.
 
