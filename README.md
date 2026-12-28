@@ -1,3 +1,5 @@
+**Français** | [English](README.en.md)
+
 # Un réveil pensé pour la vraie vie
 
 Un réveil ordinaire fait une seule chose : il sonne. Celui-ci veille sur votre matin, votre nuit et même sur les pannes de courant.
@@ -108,6 +110,12 @@ Sans Wi-Fi, le réveil vous laisse aussi régler l'heure, les minutes, le jour, 
 Choisissez l'unité de la température extérieure affichée en haut de l'écran, avec PLUS ou MOINS.
 
 <img src="images/ecran-menu-temperature.png" alt="Choix Celsius ou Fahrenheit" width="210">
+
+### Langue
+
+Choisissez la langue du réveil et de sa page cellulaire, avec PLUS ou MOINS : **FRANCAIS** ou **ENGLISH**. Le changement est immédiat, tout l'écran et la page de réglages sur votre cellulaire suivent, et le choix est gardé en mémoire. Après une remise à zéro complète, le réveil revient en français.
+
+<img src="images/ecran-menu-langue.png" alt="Choix de la langue" width="210">
 
 ### Heures de nuit
 
@@ -237,9 +245,7 @@ La page a quatre gros boutons en haut : **ALARME SEMAINE**, **ALARME WEEK-END**,
 
 Pour les alarmes, les boutons **H +** et **M +** augmentent l'heure et les minutes, **H -** et **M -** les diminuent. Le gros bouton **ACTIVE** ou **INACTIVE** en dessous active ou désactive l'alarme affichée. Vert veut dire active, rouge veut dire inactive, comme les lettres sur le réveil.
 
-<img src="images/cellulaire-alarme-semaine-inactive.png" alt="Alarme de semaine inactive sur le cellulaire" width="150"> <img src="images/cellulaire-alarme-semaine-active.png" alt="Alarme de semaine active sur le cellulaire" width="150">
-
-<img src="images/cellulaire-alarme-week-end-inactive.png" alt="Alarme de fin de semaine inactive sur le cellulaire" width="150"> <img src="images/cellulaire-alarme-week-end-active.png" alt="Alarme de fin de semaine active sur le cellulaire" width="150">
+<img src="images/cellulaire-alarme-semaine-inactive.png" alt="Alarme de semaine inactive sur le cellulaire" width="150"> <img src="images/cellulaire-alarme-semaine-active.png" alt="Alarme de semaine active sur le cellulaire" width="150"> <img src="images/cellulaire-alarme-week-end-inactive.png" alt="Alarme de fin de semaine inactive sur le cellulaire" width="150"> <img src="images/cellulaire-alarme-week-end-active.png" alt="Alarme de fin de semaine active sur le cellulaire" width="150">
 
 Pour les heures de nuit, **DEB +** et **DEB -** règlent l'heure où le réveil passe en mode nuit, et **FIN +** et **FIN -** l'heure où il en sort.
 
@@ -271,11 +277,7 @@ Si le réveil n'a jamais eu l'heure, par exemple à la première utilisation san
 
 Pour régler l'heure et la date à la main, derrière le réveil, maintenez **MODE** environ 2 secondes jusqu'au bip, puis relâchez. Après les réglages des alarmes, le réveil vous proposera l'heure, les minutes, puis la date complète : jour, mois et année. **MODE** fait passer au réglage suivant, **PLUS +** et **MOINS -** changent la valeur. Ces réglages n'apparaissent que lorsque le réveil n'a pas reçu l'heure par Internet; dès que le Wi-Fi lui donne l'heure juste, ils disparaissent des menus, parce qu'il n'y a plus rien à régler à la main.
 
-<img src="images/ecran-menu-horloge-heure.png" alt="Réglage de l'heure de l'horloge" width="210"> <img src="images/ecran-menu-horloge-minute.png" alt="Réglage des minutes de l'horloge" width="210">
-
-<img src="images/ecran-menu-date-jour.png" alt="Réglage du jour" width="210"> <img src="images/ecran-menu-date-mois.png" alt="Réglage du mois" width="210">
-
-<img src="images/ecran-menu-date-annee.png" alt="Réglage de l'année" width="210">
+<img src="images/ecran-menu-horloge-heure.png" alt="Réglage de l'heure de l'horloge" width="210"> <img src="images/ecran-menu-horloge-minute.png" alt="Réglage des minutes de l'horloge" width="210"> <img src="images/ecran-menu-date-jour.png" alt="Réglage du jour" width="210"> <img src="images/ecran-menu-date-mois.png" alt="Réglage du mois" width="210"> <img src="images/ecran-menu-date-annee.png" alt="Réglage de l'année" width="210">
 
 Dès que l'heure est réglée, à la main ou par le Wi-Fi, le message **HEURE A REGLER** disparaît et la date s'affiche normalement.
 
